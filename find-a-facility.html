@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Choose a facility type to find a place to visit.">
+  <meta name="theme-color" content="#0077c8">
+  <title>Find a Facility | Recreation and Sports</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="city-bar">
+      <div class="shell">
+        <a class="city-brand" href="https://www.mississauga.ca/" aria-label="City of Mississauga official website">Mississauga</a>
+      </div>
+    </div>
+    <div class="shell header-inner">
+      <a href="index.html" class="brand">
+        <img src="https://www.mississauga.ca/wp-content/uploads/sites/5/2019/10/03103631/Recreation-and-sports.svg" width="283" height="27" alt="Recreation and Sports">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" hidden>Menu</button>
+      <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="programs-and-activities.html">Programs and Activities</a></li>
+          <li><a href="facilities-and-rentals.html" data-active>Facilities and Rentals</a></li>
+          <li><a href="camps.html">Camps</a></li>
+          <li><a href="memberships.html">Memberships</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="shell page-main" tabindex="-1">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="facilities-and-rentals.html">Facilities and Rentals</a></li><li aria-current="page">Find a Facility</li></ol></nav>
+    <section class="cover" aria-labelledby="page-title">
+      <div class="cover-copy">
+        <h1 id="page-title">Find a Facility</h1>
+        <p>Choose a facility type to find a place to visit.</p>
+      </div>
+      <figure class="cover-media">
+        <img src="https://www.mississauga.ca/wp-content/uploads/sites/6/2021/10/06120011/Image_ChurchillMeadowsCC_762x400.png" alt="Churchill Meadows Community Centre seen from outside." width="762" height="400" fetchpriority="high" decoding="async">
+        <figcaption class="photo-credit">Photo © <a href="https://www.mississauga.ca/miway-transit/announcements/service-to-churchill-meadows-community-centre-and-sports-park-starts-on-oct-25/">City of Mississauga</a></figcaption>
+      </figure>
+    </section>
+    <section class="section-block" aria-labelledby="content-heading">
+      <h2 id="content-heading" class="section-title">Facility types</h2>
+      <div class="catalog-search" hidden>
+        <label for="facility-filter">Filter facility types</label>
+        <input type="search" id="facility-filter" placeholder="Try pool, gym, or ice rink" autocomplete="off" aria-describedby="facility-count">
+        <p class="catalog-status" id="facility-count" role="status">7 facility types</p>
+      </div>
+      <div class="destination-grid">
+        <a class="destination" href="arenas.html" data-facility-type="skate skating ice rink hockey">
+          <div class="card-copy"><h3>Arenas</h3><p>Find ice rinks, skating sessions, and hockey venues.</p></div>
+        </a>
+        <a class="destination" href="community-centres.html" data-facility-type="community center gym recreation">
+          <div class="card-copy"><h3>Community Centres</h3><p>Explore local recreation centres and their amenities.</p></div>
+        </a>
+        <a class="destination" href="fitness-centres.html" data-facility-type="fitness center gym exercise">
+          <div class="card-copy"><h3>Fitness Centres</h3><p>Find indoor gyms and workout facilities.</p></div>
+        </a>
+        <a class="destination" href="golf-courses.html" data-facility-type="golf tee driving range">
+          <div class="card-copy"><h3>Golf Courses</h3><p>Find Mississauga’s public golf courses and tee-time information.</p></div>
+        </a>
+        <a class="destination" href="heritage-halls.html" data-facility-type="historic hall venue rental">
+          <div class="card-copy"><h3>Heritage Halls</h3><p>Find historic venues and check available spaces.</p></div>
+        </a>
+        <a class="destination" href="outdoor-pools.html" data-facility-type="outdoor swimming water aquatic">
+          <div class="card-copy"><h3>Outdoor Pools</h3><p>Find seasonal outdoor pools and swim times.</p></div>
+        </a>
+        <a class="destination" href="indoor-pools.html" data-facility-type="indoor swimming water lane aquatic">
+          <div class="card-copy"><h3>Indoor Pools</h3><p>Browse indoor pools and plan a visit any season.</p></div>
+        </a>
+      </div>
+      <p class="empty-state" id="facility-empty" hidden>No facility types match. Try a different word.</p>
+      
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <p class="footer-title">Recreation and Sports</p>
+        <p class="footer-note">Website design study · Photos © <a href="https://www.mississauga.ca/recreation-and-sports/">www.mississauga.ca</a></p>
+      </div>
+      <ul class="footer-links"><li><a href="https://www.mississauga.ca/recreation-and-sports/locations-and-rentals/locations/">Official page</a></li><li><a href="https://www.mississauga.ca/recreation-and-sports/contact-recreation-and-sports/">Contact recreation services</a></li><li><a href="https://www.mississauga.ca/home/privacy-and-terms/">Photo terms</a></li></ul>
+    </div>
+  </footer>
+</body>
+</html>
